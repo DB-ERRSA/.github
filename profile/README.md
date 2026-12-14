@@ -1,3 +1,4 @@
+
 # ERRSA Minecraft
 
 Custom Minecraft server software, web services, and supporting resources for the **Embry-Riddle Resident Student Association (ERRSA) Minecraft Network**.
@@ -21,14 +22,14 @@ Custom Minecraft server software, web services, and supporting resources for the
 
 | Repository | Purpose |
 | --- | --- |
-| [EventBridge-Addons](https://github.com/DB-ERRSA/EventBridge-Addons) | Developer SDK and project template for independent EventBridge game integrations |
+| [EventBridge-Addons](https://github.com/DB-ERRSA/EventBridge-Addons) *(Private)* | Developer SDK and project template for independent EventBridge game integrations |
 
 ### Websites & Documentation
 
 | Repository | Purpose |
 | --- | --- |
 | [ERRSA-Staff-Wiki](https://github.com/DB-ERRSA/ERRSA-Staff-Wiki) | Staff handbook, training, and operational documentation |
-| [ERRSA-MC-Handbook](https://github.com/DB-ERRSA/ERRSA-Minecraft-Handbook) | Server website + ERRSA MC Discord bot |
+| [ERRSA-Minecraft-Handbook](https://github.com/DB-ERRSA/ERRSA-Minecraft-Handbook) *(Private)* | Server website + ERRSA MC Discord bot |
 
 ### Resource Packs
 
@@ -39,8 +40,9 @@ Custom Minecraft server software, web services, and supporting resources for the
 ## Documentation
 
 - [Staff Wiki](https://db-errsa.github.io/ERRSA-Staff-Wiki/) — staff procedures, training, and system guides
-- [Repository directory](https://github.com/DB-ERRSA?tab=repositories) — all public repositories
+- [Repository directory](https://github.com/orgs/DB-ERRSA/repositories) — all public repositories
 
 ## Archived Projects
 
 Superseded or discontinued repositories are retained in GitHub's archived repositories for reference.
+
